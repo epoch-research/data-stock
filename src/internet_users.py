@@ -45,7 +45,7 @@ def popular_platforms_2024():
     fb_avg_post_length = sq.to(40, 90) # Median 60, from https://github.com/jerryspan/FacebookR/
     fb_avg_comment_length = sq.to(17, 40) # Median 26, from https://github.com/jerryspan/FacebookR/
 
-    fb_tokens_2024 = fb_users * (
+    fb_tokens_2024 = fb_users * 12 * (
             fb_posts_per_usermonth*fb_avg_post_length
             + fb_comments_per_usermonth*fb_avg_comment_length)
     fb_traffic_share = 0.036
